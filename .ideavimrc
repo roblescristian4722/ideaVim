@@ -1,0 +1,43 @@
+" remaping hjlk keys
+noremap j h
+noremap k j
+noremap l k
+noremap ñ l
+
+noremap J H
+noremap K J
+noremap L K
+noremap Ñ L
+
+set relativenumber
+
+" Enabled getting to EOL on normal mode
+set ve=onemore
+set sel=inclusive
+
+" Searching configs
+set hlsearch
+set incsearch
+set ignorecase
+set smartcase
+
+" Uses system clipboard instead of vim's clipboard
+set clipboard=unnamedplus
+noremap  y "+y
+noremap  Y "+Y
+noremap  p "+p
+noremap  P "+P
+noremap  d "_d
+noremap  c "+C
+noremap  C "+C
+vnoremap y "+y
+vnoremap Y "+Y
+vnoremap p "+p
+vnoremap P "+P
+vnoremap d "_d
+vnoremap D "_D
+vnoremap C "+C
+vnoremap c "+c
+
+vmap <Tab> >gv
+vmap <S-Tab> <gv
